@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Viaje a México</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="bg-gray-900 flex justify-center items-center h-screen">
+
+    <!-- iPhone-like Frame -->
+    <div class="w-full max-w-sm h-full bg-white shadow-2xl rounded-lg overflow-hidden flex flex-col">
+
+        <!-- Main Content Area -->
+        <main class="flex-1 overflow-y-auto custom-scrollbar relative">
+            <!-- Home Screen -->
+            <div id="page-home" class="h-full">
+                <div id="home-screen" class="h-full flex flex-col justify-center items-center text-white p-6 relative">
+                    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+                    <div class="relative z-10 text-center">
+                        <h1 class="text-5xl font-bold tracking-tight">Viaje a México</h1>
+                        <p class="text-lg mt-2 opacity-90">Una Aventura Inolvidable</p>
+                        <label for="bg-uploader" class="mt-8 inline-block bg-white/20 backdrop-blur-sm text-white font-semibold py-2 px-5 rounded-full cursor-pointer hover:bg-white/30 transition-colors">
+                            Cargar Foto de Fondo
+                        </label>
+                        <input type="file" id="bg-uploader" accept="image/*">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Agenda Screen -->
+            <div id="page-agenda" class="p-4 hidden">
+                <h1 class="text-2xl font-bold text-gray-800 mb-4">Agenda del Viaje</h1>
+                <div id="agenda-list" class="space-y-4"></div>
+            </div>
+
+            <!-- Recomendaciones Screen -->
+            <div id="page-recomendaciones" class="p-4 hidden">
+                <h1 class="text-2xl font-bold text-gray-800 mb-4">Recomendaciones</h1>
+                <ul id="recomendaciones-list" class="space-y-3 list-inside"></ul>
+            </div>
+
+            <!-- Direcciones Screen -->
+            <div id="page-direcciones" class="p-4 hidden">
+                <h1 class="text-2xl font-bold text-gray-800 mb-4">Direcciones Clave</h1>
+                <div id="direcciones-list" class="space-y-3"></div>
+            </div>
+        </main>
+
+        <!-- Bottom Navigation Bar -->
+        <nav class="bg-gray-100 border-t border-gray-200 safe-area-bottom">
+            <div class="flex justify-around items-center h-16">
+                <button data-page="agenda" class="nav-btn flex flex-col items-center text-gray-500 hover:text-blue-600 transition-colors w-1/4">
+                    <i data-lucide="calendar-check"></i>
+                    <span class="text-xs mt-1">Agenda</span>
+                </button>
+                <button data-page="recomendaciones" class="nav-btn flex flex-col items-center text-gray-500 hover:text-blue-600 transition-colors w-1/4">
+                    <i data-lucide="star"></i>
+                    <span class="text-xs mt-1">Tips</span>
+                </button>
+                <button data-page="direcciones" class="nav-btn flex flex-col items-center text-gray-500 hover:text-blue-600 transition-colors w-1/4">
+                    <i data-lucide="map-pin"></i>
+                    <span class="text-xs mt-1">Direcciones</span>
+                </button>
+                <button data-page="home" class="nav-btn flex flex-col items-center text-gray-500 hover:text-blue-600 transition-colors w-1/4">
+                    <i data-lucide="log-out"></i>
+                    <span class="text-xs mt-1">Salir</span>
+                </button>
+            </div>
+        </nav>
+    </div>
+
+    <script defer src="assets/app.js"></script>
+</body>
+</html>
